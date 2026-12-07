@@ -9,7 +9,7 @@ description = "Weekly PageSpeed Insights scores and Core Web Vitals of a few pag
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Axel Sports AI", email = "hello@tennisai.net" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["pagespeed", "lighthouse", "core-web-vitals", "seo", "performance", "monitoring"]
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
