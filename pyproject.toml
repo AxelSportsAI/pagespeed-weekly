@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pagespeed-weekly"
+version = "0.1.0"
+description = "Weekly PageSpeed Insights scores and Core Web Vitals of a few pages to one CSV, with the top 3 fixes."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Axel Sports AI", email = "hello@tennisai.net" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["pagespeed", "lighthouse", "core-web-vitals", "seo", "performance", "monitoring"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+pagespeed-weekly = "pagespeed_weekly:main"
+
+[project.urls]
+Homepage = "https://github.com/AxelSportsAI/pagespeed-weekly"
+"Axel Sports AI" = "https://axelai.net"
+
+[tool.setuptools]
+packages = ["pagespeed_weekly"]

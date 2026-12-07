@@ -1,0 +1,189 @@
+{
+ "lighthouseResult": {
+  "categories": {
+   "performance": {
+    "score": 0.68
+   },
+   "best-practices": {
+    "score": 0.73
+   }
+  },
+  "audits": {
+   "bootup-time": {
+    "title": "Reduce JavaScript execution time",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 3132.255599999985,
+    "metricSavings": {
+     "TBT": 1350
+    },
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.f3e0FUiibJ4.2021.O/am=AAAAAEAAADg/d=1/excm=base,root/br=1/rs=AGKMywFxG-qCN-ymnFwK8eO7EEljCqZPiA/m=root,base",
+       "total": 1166.4887999999848,
+       "scripting": 895.4891999999849
+      },
+      {
+       "url": "https://www.youtube.com/s/player/05692067/player_embed_es6.vflset/nl_NL/base.js",
+       "total": 708.1704,
+       "scripting": 125.8584
+      },
+      {
+       "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.f3e0FUiibJ4.2021.O/ck=ytembeds.base.WhcsbGLit04.L.W.O/am=AAAAAEAAADg/d=1/exm=base,root/excm=base,root/ed=1/br=1/rs=AGKMywF5jEvtPhlvysbVxSj-TCuHHP8F5A/m=r78Drb",
+       "total": 616.6272,
+       "scripting": 246.57480000000004
+      },
+      {
+       "url": "Unattributable",
+       "total": 252.12959999999714,
+       "scripting": 5.395200000000002
+      }
+     ]
+    }
+   },
+   "mainthread-work-breakdown": {
+    "title": "Minimize main-thread work",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 5054.728799999849,
+    "metricSavings": {
+     "TBT": 1550
+    },
+    "details": {
+     "type": "table",
+     "items": [
+      {},
+      {},
+      {},
+      {}
+     ]
+    }
+   },
+   "render-blocking-insight": {
+    "title": "Render-blocking requests",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 127,
+    "metricSavings": {
+     "LCP": 150,
+     "FCP": 150
+    },
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "url": "https://example.com/_next/static/chunks/39ovy963oy7mu.css",
+       "totalBytes": 13284
+      }
+     ]
+    }
+   },
+   "unused-javascript": {
+    "title": "Reduce unused JavaScript",
+    "score": 0.5,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 0,
+    "metricSavings": {
+     "LCP": 0,
+     "FCP": 0
+    },
+    "details": {
+     "type": "opportunity",
+     "overallSavingsMs": 0,
+     "overallSavingsBytes": 2311346,
+     "items": [
+      {
+       "url": "https://www.youtube.com/s/player/05692067/player_embed_es6_tcl.vflset/nl_NL/base.js",
+       "wastedBytes": 397653,
+       "totalBytes": 577965
+      },
+      {
+       "url": "https://www.youtube.com/s/player/05692067/player_embed_es6.vflset/nl_NL/base.js",
+       "wastedBytes": 368987,
+       "totalBytes": 511962
+      },
+      {
+       "url": "https://www.youtube.com/s/player/05692067/player_embed_es6.vflset/nl_NL/base.js",
+       "wastedBytes": 368983,
+       "totalBytes": 511962
+      },
+      {
+       "url": "https://www.youtube.com/s/player/05692067/player_embed_es6.vflset/nl_NL/base.js",
+       "wastedBytes": 368404,
+       "totalBytes": 511962
+      }
+     ]
+    }
+   },
+   "total-blocking-time": {
+    "title": "Total Blocking Time",
+    "score": 0.13,
+    "scoreDisplayMode": "numeric",
+    "numericValue": 1559
+   },
+   "largest-contentful-paint": {
+    "title": "Largest Contentful Paint",
+    "score": 1,
+    "scoreDisplayMode": "numeric",
+    "numericValue": 926.5680820601137
+   },
+   "cumulative-layout-shift": {
+    "title": "Cumulative Layout Shift",
+    "score": 1,
+    "scoreDisplayMode": "numeric",
+    "numericValue": 0,
+    "details": {
+     "type": "debugdata",
+     "items": [
+      {}
+     ]
+    }
+   },
+   "first-contentful-paint": {
+    "title": "First Contentful Paint",
+    "score": 1,
+    "scoreDisplayMode": "numeric",
+    "numericValue": 926.5680820601137
+   },
+   "speed-index": {
+    "title": "Speed Index",
+    "score": 0.36,
+    "scoreDisplayMode": "numeric",
+    "numericValue": 6689.800201301818
+   },
+   "server-response-time": {
+    "title": "Initial server response time was short",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 3,
+    "metricSavings": {
+     "LCP": 0,
+     "FCP": 0
+    },
+    "details": {
+     "type": "opportunity",
+     "overallSavingsMs": 0,
+     "items": [
+      {
+       "url": "https://example.com/athlete/carlos-alcaraz"
+      }
+     ]
+    }
+   },
+   "errors-in-console": {
+    "title": "Browser errors were logged to the console",
+    "score": 0,
+    "scoreDisplayMode": "binary",
+    "details": {
+     "type": "table",
+     "items": [
+      {}
+     ]
+    }
+   }
+  }
+ },
+ "loadingExperience": {}
+}
